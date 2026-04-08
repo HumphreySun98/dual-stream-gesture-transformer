@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Unrelated sibling project present in workspace
+nasdaq-tqqq-ai/
+
+# Large / transient artifacts (uncomment if you prefer not to commit them)
+# checkpoints/
+# real_dataset.npz
+# *.mp4
